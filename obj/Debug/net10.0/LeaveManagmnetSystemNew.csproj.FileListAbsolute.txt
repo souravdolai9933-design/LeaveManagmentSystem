@@ -333,3 +333,7 @@ C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\obj\Debu
 C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\obj\Debug\net10.0\LeaveManagmnetSystemNew.genruntimeconfig.cache
 C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\obj\Debug\net10.0\ref\LeaveManagmnetSystemNew.dll
 C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\obj\Debug\net10.0\LeaveManagmnetSystemNew.sourcelink.json
+C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\obj\Debug\net10.0\compressed\3c2rv7tj4d-{0}-sdrpbs8ck2-sdrpbs8ck2.gz
+C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\obj\Debug\net10.0\compressed\baoz1akptb-{0}-byrjuzyfnn-byrjuzyfnn.gz
+C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\obj\Debug\net10.0\compressed\cincsh0suf-{0}-lcdc0wdcz2-lcdc0wdcz2.gz

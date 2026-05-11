@@ -68,6 +68,9 @@ builder.Services.AddSingleton<DbConnectionFactory>();
 // EmployeeRepository object will be provided automatically
 builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
 
+// dependency injection for AdminRepository
+builder.Services.AddScoped<IAdminRepository, AdminRepository>();
+
 // JwtHelper registration so it can be injected into controllers
 builder.Services.AddScoped<JwtHelper>();
 

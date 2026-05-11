@@ -1,0 +1,314 @@
+﻿@{
+    Layout = null;
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Admin Dashboard</title>
+
+    <!-- CSS -->
+    <link href="~/css/dashboard.css" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-wrapper">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-calendar-days"></i>
+                </span>
+
+                <h2>
+                    Leave Management <br />
+                    System
+                </h2>
+            </div>
+
+            <!-- Menu -->
+            <nav class="menu">
+
+                <a class="active" href="#">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-user"></i>
+                    Employees
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-file-pen"></i>
+                    Leave Requests
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-check"></i>
+                    Approve Leaves
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Leave Types
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-chart-column"></i>
+                    Reports
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+
+            </nav>
+
+            <!-- Logout -->
+            <div class="logout">
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <div class="top-left">
+
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-bars"></i>
+                    </span>
+
+                    <h1>Dashboard</h1>
+
+                </div>
+
+                <div class="top-right">
+
+                    <span class="bell">
+                        <i class="fa-solid fa-bell"></i>
+                    </span>
+
+                    <span class="admin-img">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </span>
+
+                    <span>
+                        Admin
+                        <i class="fa-solid fa-angle-down"></i>
+                    </span>
+
+                </div>
+
+            </header>
+
+            <!-- Welcome Section -->
+            <section class="welcome">
+
+                <div>
+                    <h2>Welcome back, Admin!</h2>
+                    <p>Here's an overview of leave management.</p>
+                </div>
+
+                <div class="date-box">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    @DateTime.Now.ToString("dd dddd yyyy,")
+                </div>
+
+            </section>
+
+            <!-- Dashboard Cards -->
+            <section class="cards">
+
+                <!-- Total Employees -->
+                <div class="card">
+
+                    <div class="card-icon blue">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div>
+                        <h4>Total Employees</h4>
+                        <h2>@ViewBag.TotalEmp</h2>
+
+                        <a asp-controller="Admin" asp-action="GetAllEmployeeDetails">
+                            View all employees
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Pending Requests -->
+                <div class="card">
+
+                    <div class="card-icon orange">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <h4>Pending Requests</h4>
+                        <h2>@ViewBag.pendingLeave</h2>
+
+                        <a href="#">
+                            View pending requests
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Approved Leaves -->
+                <div class="card">
+
+                    <div class="card-icon green">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <div>
+                        <h4>Approved Leaves</h4>
+                        <h2>@ViewBag.ApprovalLeae</h2>
+
+                        <a href="#">
+                            View approved leaves
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Rejected Leaves -->
+                <div class="card">
+
+                    <div class="card-icon red">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+
+                    <div>
+                        <h4>Rejected Leaves</h4>
+                        <h2>@ViewBag.RejectedLeave</h2>
+
+                        <a href="#">
+                            View rejected leaves
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Recent Leave Requests -->
+            <section class="table-section">
+
+                <div class="table-header">
+
+                    <h3>
+                        <i class="fa-solid fa-list"></i>
+                        Recent Leave Requests
+                    </h3>
+
+                    <a href="#">
+                        View all requests
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>Employee Name</th>
+                            <th>Email Id</th>
+                            <th>From</th>
+                            <th>To</th>
+                            <th>Leave Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @foreach (var emp in ViewBag.EmployeeList)
+                        {
+                            <tr>
+                                <th>
+                                    <img src="~/Images/@emp.Images" class="emp-img" alt="Employee img">
+                                     
+
+                                    </th>
+
+                                <td>@emp.Employee_Name</td>
+
+                                <td>@emp.Email_ID</td>
+
+
+                                <td>@emp.DOB.ToString("dd MMM yyyy")</td>
+
+                                <td>@emp.DOJ.ToString("dd MMM yyyy")</td>
+
+                                <td>
+
+                                    @if (emp.LeaveStatus == "APPROVED")
+                                    {
+                                        <span class="status approved">
+                                            @emp.LeaveStatus
+                                        </span>
+                                    }
+
+                                    else if (emp.LeaveStatus == "PENDING")
+                                    {
+                                        <span class="status pending">
+                                            @emp.LeaveStatus
+                                        </span>
+                                    }
+
+                                    else if (emp.LeaveStatus == "REJECT")
+                                    {
+                                        <span class="status rejected">
+                                            @emp.LeaveStatus
+                                        </span>
+                                    }
+
+                                    else
+                                    {
+                                        <span class="status noleave">
+                                            @emp.LeaveStatus
+                                        </span>
+                                    }
+
+                                </td>
+
+                            </tr>
+                        }
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

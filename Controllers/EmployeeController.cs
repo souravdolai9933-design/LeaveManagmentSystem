@@ -39,10 +39,10 @@ namespace LeaveManagmnetSystemNew.Controllers
         {
 
             return View();
-             
+
         }
 
-       
+
         [AllowAnonymous]
         [HttpPost]
         public async Task<IActionResult> LoginUser(LoginModel log)
@@ -54,7 +54,7 @@ namespace LeaveManagmnetSystemNew.Controllers
             {
                 ViewBag.Error = "Invalid username or password";
 
-                return RedirectToAction("GetLogin","Employee");
+                return RedirectToAction("GetLogin", "Employee");
             }
 
             // Generate Jwt Token
@@ -65,8 +65,18 @@ namespace LeaveManagmnetSystemNew.Controllers
             HttpContext.Session.SetString("Employee_ID", user.Employee_ID.ToString());
             HttpContext.Session.SetString("Employee_Name", user.Employee_Name);
             HttpContext.Session.SetString("Role", user.Role_Name);
+
+            if (user.Role_Name == "Admin")
+            {
+                return RedirectToAction("GetDashboard", "Admin");
+            }
+
+
             return View();
+
+
         }
 
+        
     }
 }

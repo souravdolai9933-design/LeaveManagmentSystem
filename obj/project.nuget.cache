@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "nitR5Y5FFfg=",
+  "dgSpecHash": "NnHktaw4q70=",
   "success": true,
   "projectFilePath": "C:\\LeaveManagmentSystem\\LeaveManagmnetSystemNew\\LeaveManagmnetSystemNew\\LeaveManagmnetSystemNew.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\TP-User\\.nuget\\packages\\buildbundlerminifier\\3.2.449\\buildbundlerminifier.3.2.449.nupkg.sha512",
     "C:\\Users\\TP-User\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
     "C:\\Users\\TP-User\\.nuget\\packages\\humanizer\\2.14.1\\humanizer.2.14.1.nupkg.sha512",
     "C:\\Users\\TP-User\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

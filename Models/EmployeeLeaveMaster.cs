@@ -14,5 +14,6 @@
         public DateTime Created_Date { get; set; }
         public string Last_Modified_By { get; set; }
         public DateTime? Last_Modified_Date { get; set; }
+
     }
 }

@@ -1,5 +1,14 @@
+wwwroot\css\dashboard.css
+wwwroot\css\getLogin.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\images\Emp.3.avif
+wwwroot\images\Emp1.webp
+wwwroot\images\Emp2.png
+wwwroot\images\Emp3.jpg
+wwwroot\images\Emp4.webp
+wwwroot\images\Emp5.jpg
+wwwroot\js\GetAllEmployee.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
@@ -123,3 +132,6 @@ C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\wwwroot\
 C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\wwwroot\lib\jquery\dist\jquery.slim.min.js
 C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\wwwroot\lib\jquery\LICENSE.txt
+C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\wwwroot\css\getLogin.css
+C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\wwwroot\css\dashboard.css
+C:\LeaveManagmentSystem\LeaveManagmnetSystemNew\LeaveManagmnetSystemNew\wwwroot\js\GetAllEmployee.js
