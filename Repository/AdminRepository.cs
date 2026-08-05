@@ -57,6 +57,10 @@ namespace LeaveManagmnetSystemNew.Repository
                 throw;
             }
         }
+         public void Dispose()
+    {
+        throw new NotImplementedException();
+    }
 
 
 

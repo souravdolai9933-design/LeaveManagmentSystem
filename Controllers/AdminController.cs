@@ -57,6 +57,16 @@ namespace LeaveManagmnetSystemNew.Controllers
         {
             return View();
         }
+        [HttpGet]
+        public IActionResult GetAllEmployeeDetailsJson()
+        {
+            return View();
+        }
+        [HttpGet]
+        public void Disposing()
+        {
+            throw new NotImplementedException();
+        }
 
         [HttpGet]
         public async Task<JsonResult> GetAllEmployeeJson()
