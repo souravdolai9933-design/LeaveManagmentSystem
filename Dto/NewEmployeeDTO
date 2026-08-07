@@ -1,0 +1,12 @@
+namespace LeaveManagmnetSystemNew.Dto
+{
+    class NewEmployeeDTO
+    {
+        public string Employee_Name { get; set; }
+        public string Email_ID { get; set; }
+        public DateTime DOB { get; set; }
+        public DateTime DOJ { get; set; }
+
+        public string Images { get; set; }
+    }
+}

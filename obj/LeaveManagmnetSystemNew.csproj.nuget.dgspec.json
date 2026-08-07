@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj": {}
+    "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LMS\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj": {}
   },
   "projects": {
-    "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj": {
+    "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LMS\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj",
+        "projectUniqueName": "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LMS\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj",
         "projectName": "LeaveManagmnetSystemNew",
-        "projectPath": "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj",
+        "projectPath": "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LMS\\LeaveManagmentSystem\\LeaveManagmnetSystemNew.csproj",
         "packagesPath": "C:\\Users\\TP-User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LeaveManagmentSystem\\obj\\",
+        "outputPath": "C:\\Users\\TP-User\\Documents\\Sourabh Project\\LMS\\LeaveManagmentSystem\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

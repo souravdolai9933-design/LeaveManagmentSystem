@@ -23,6 +23,16 @@ namespace LeaveManagmnetSystemNew.Controllers
 
         }
 
+        public async Task<IActionResult> GetEmployeeById(int employeeId)
+        {
+            var employee = await _employeeRepository.GetEmployeeById(employeeId);
+            if (employee == null)
+            {
+                return NotFound();
+            }
+            return View(employee);
+        }    
+
         [HttpGet]
         public async Task<ViewResult> GetAllEmployee()
         {
