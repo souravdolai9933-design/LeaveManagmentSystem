@@ -9,5 +9,6 @@ namespace LeaveManagmnetSystemNew.Interfaces
 
         //lOGIN Methode
          Task<LoginUser> lOGIN(string username, string password);
+         Task<EmployeeMaster> GetEmployeeById(int employeeId);
     }
 }

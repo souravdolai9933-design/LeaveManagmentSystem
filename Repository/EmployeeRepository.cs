@@ -33,6 +33,16 @@ namespace LeaveManagmnetSystemNew.Repository
             return employees.ToList();
         }
 
+        public async Task<EmployeeMaster> GetEmployeeById(int employeeId)
+        {
+            string query = "SELECT * FROM Employee_Master WHERE EMPLOYEE_ID = @EmployeeId";
+
+            using var connection = _connectionFactory.CreateConnection();
+
+            var employee = await connection.QueryFirstOrDefaultAsync<EmployeeMaster>(query, new { EmployeeId = employeeId });
+
+            return employee;
+        }
         public async Task<LoginUser> lOGIN(string username, string password)
         {
             // Create Connection With DatabSE
@@ -51,9 +61,11 @@ namespace LeaveManagmnetSystemNew.Repository
      WHERE EL.USERNAME = @Username AND EL.PASSWORD = @Password
     AND EL.ACTIVE = 1 AND RM.ACTIVE = 1";
 
+#pragma warning disable CS8603 // Possible null reference return.
             return await connection.QueryFirstOrDefaultAsync<LoginUser>(
                 QUERY, new { Username = username, Password = password }
                 );
+#pragma warning restore CS8603 // Possible null reference return.
         }
 
 
